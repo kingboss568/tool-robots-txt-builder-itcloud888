@@ -1,0 +1,45 @@
+Robots.txt Builder
+
+Robots.txt Builder is a practical seo ops workspace for developer teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://robots-txt.itcloud888.com/
+- https://robots-txt.itcloud888.com/tool/
+- https://robots-txt.itcloud888.com/workspace/
+- https://robots-txt.itcloud888.com/reports/
+- https://robots-txt.itcloud888.com/guides/
+- https://robots-txt.itcloud888.com/library/
+- https://robots-txt.itcloud888.com/templates/
+- https://robots-txt.itcloud888.com/compare/
+- https://robots-txt.itcloud888.com/checklists/
+- https://robots-txt.itcloud888.com/integrations/
+- https://robots-txt.itcloud888.com/settings/
+- https://robots-txt.itcloud888.com/plans/
+- https://robots-txt.itcloud888.com/faq/
+- https://robots-txt.itcloud888.com/privacy/
+- https://robots-txt.itcloud888.com/about/
+- https://robots-txt.itcloud888.com/guides/draft-meta-tags-1/
+- https://robots-txt.itcloud888.com/guides/plan-a-sitemap-2/
+- https://robots-txt.itcloud888.com/guides/prepare-robots-rules-3/
+- https://robots-txt.itcloud888.com/guides/compare-search-snippets-4/
+- https://robots-txt.itcloud888.com/guides/audit-structured-data-5/
+- https://robots-txt.itcloud888.com/guides/export-technical-notes-6/
+- https://robots-txt.itcloud888.com/guides/draft-meta-tags-7/
+- https://robots-txt.itcloud888.com/guides/plan-a-sitemap-8/
+- https://robots-txt.itcloud888.com/guides/prepare-robots-rules-9/
+- https://robots-txt.itcloud888.com/guides/compare-search-snippets-10/
+- https://robots-txt.itcloud888.com/guides/audit-structured-data-11/
+- https://robots-txt.itcloud888.com/guides/export-technical-notes-12/
+- https://robots-txt.itcloud888.com/guides/draft-meta-tags-13/
+- https://robots-txt.itcloud888.com/guides/plan-a-sitemap-14/
+- https://robots-txt.itcloud888.com/guides/prepare-robots-rules-15/
+- https://robots-txt.itcloud888.com/guides/compare-search-snippets-16/
+- https://robots-txt.itcloud888.com/guides/audit-structured-data-17/
+- https://robots-txt.itcloud888.com/guides/export-technical-notes-18/
+- https://robots-txt.itcloud888.com/guides/draft-meta-tags-19/
+- https://robots-txt.itcloud888.com/guides/plan-a-sitemap-20/
+- https://robots-txt.itcloud888.com/guides/prepare-robots-rules-21/
+- https://robots-txt.itcloud888.com/guides/compare-search-snippets-22/
+- https://robots-txt.itcloud888.com/guides/audit-structured-data-23/
+- https://robots-txt.itcloud888.com/guides/export-technical-notes-24/
+- https://robots-txt.itcloud888.com/guides/draft-meta-tags-25/
